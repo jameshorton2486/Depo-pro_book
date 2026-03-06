@@ -1,0 +1,7 @@
+python-dotenv>=1.0.1
+anthropic>=0.55.0
+openai>=1.40.0
+google-genai>=0.3.0
+chromadb>=0.5.11
+sentence-transformers>=3.0.1
+pypandoc>=1.13

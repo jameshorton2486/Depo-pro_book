@@ -1,0 +1,26 @@
+{
+  "project": "legal_transcription_book",
+  "timestamp": "2026-03-06T15:16:47",
+  "missing": [],
+  "present": [
+    "app/main.py",
+    "app/config.py",
+    "agents/draft_agent.py",
+    "agents/verify_agent.py",
+    "agents/refine_agent.py",
+    "agents/consistency_agent.py",
+    "agents/legal_accuracy_agent.py",
+    "memory/embeddings.py",
+    "memory/vector_store.py",
+    "pipeline/chapter_pipeline.py",
+    "io/book_loader.py",
+    "io/exporter.py",
+    "governance/style_sheet.md",
+    "governance/banned_phrases.md",
+    "requirements.txt",
+    "README.md"
+  ],
+  "chapter_count": 1,
+  "prompt_count": 5,
+  "status": "PASS"
+}

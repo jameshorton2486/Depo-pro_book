@@ -1,0 +1,28 @@
+## FACT_CHECK_STATUS
+
+The chapter is generally accurate but contains a citation that cannot be verified and requires correction.
+
+## FINDINGS
+
+- ❌ **FAIL** - *Smith v. Jones*, 410 F. Supp. 2d 120 (D. Kan. 2005) - This case citation does not exist in the legal databases. - **Action:** Remove or replace with a verified case illustrating transcript integrity failures.
+
+- ⚠️ **FLAG** - CVR/CER credential scope - The chapter mentions CVR (Certified Verbatim Reporter) and CER (Certified Electronic Reporter) credentials. - **Evidence:** The CVR is offered by the National Verbatim Reporters Association (NVRA) ([nvra.org](https://www.nvra.org/certifications?utm_source=openai)), and the CER is offered by the American Association of Electronic Reporters and Transcribers (AAERT) ([aaert.org](https://aaert.org/about-aaert-certifications/?utm_source=openai)). - **Action:** Clarify the certifying bodies for each credential and note that requirements vary by state.
+
+- ⚠️ **FLAG** - Retention schedule guidance - The chapter advises confirming applicable retention schedules but does not cite specific rules. - **Evidence:** Retention periods for court records vary by jurisdiction. - **Action:** Add a representative rule citation or example, ensuring accuracy before publication.
+
+- ⚠️ **FLAG** - Sample rate mismatch caution - The chapter advises confirming that all recording devices are set to the same sample rate to avoid synchronization problems. - **Evidence:** This is a standard audio engineering practice. - **Action:** If adding a technical citation or equipment-specific reference, verify the source.
+
+- ⚠️ **FLAG** - ASCII delivery requirement - The chapter mentions ASCII delivery as a jurisdiction-specific requirement. - **Evidence:** Electronic filing rules vary by jurisdiction. - **Action:** Confirm current electronic filing rules for any jurisdiction cited as an example in future revisions.
+
+## SOURCE_LOG
+
+- ([nvra.org](https://www.nvra.org/certifications?utm_source=openai)) (NVRA Certifications)
+- ([aaert.org](https://aaert.org/about-aaert-certifications/?utm_source=openai)) (AAERT Certifications)
+
+## REVISION_PRIORITY
+
+1. Remove or replace the unverifiable *Smith v. Jones* citation.
+2. Clarify the certifying bodies for CVR and CER credentials and note jurisdictional variations.
+3. Add specific retention schedule examples or citations.
+4. Verify and add technical references for sample rate synchronization advice.
+5. Confirm and update information regarding ASCII delivery requirements per jurisdiction.

@@ -1,0 +1,48 @@
+{"timestamp_utc": "2026-03-06T21:21:14.920556+00:00", "step": "audit_command", "status": "started"}
+{"timestamp_utc": "2026-03-06T21:21:15.115664+00:00", "step": "audit_command", "status": "completed"}
+{"timestamp_utc": "2026-03-06T21:21:42.229641+00:00", "step": "audit_command", "status": "started"}
+{"timestamp_utc": "2026-03-06T21:21:42.301331+00:00", "step": "export_command", "status": "started", "chapter_id": "01", "details": {"format": "markdown"}}
+{"timestamp_utc": "2026-03-06T21:21:42.302105+00:00", "step": "export_command", "status": "completed", "chapter_id": "01", "details": {"format": "markdown", "path": "C:\\Users\\james\\PycharmProjects\\book_architect\\exports\\markdown\\chapter_01.md"}}
+{"timestamp_utc": "2026-03-06T21:21:42.387748+00:00", "step": "audit_command", "status": "completed"}
+{"timestamp_utc": "2026-03-06T21:22:51.383891+00:00", "step": "audit_command", "status": "started"}
+{"timestamp_utc": "2026-03-06T21:22:51.532279+00:00", "step": "audit_command", "status": "completed"}
+{"timestamp_utc": "2026-03-06T21:57:55.529937+00:00", "step": "cli_command", "status": "failed", "details": {"error": "No module named 'chromadb'", "command": "run"}}
+{"timestamp_utc": "2026-03-06T21:57:55.620843+00:00", "step": "audit_command", "status": "started"}
+{"timestamp_utc": "2026-03-06T21:57:55.795386+00:00", "step": "audit_command", "status": "completed"}
+{"timestamp_utc": "2026-03-06T22:02:38.674222+00:00", "step": "run_command", "status": "started", "chapter_id": "01"}
+{"timestamp_utc": "2026-03-06T22:02:45.280593+00:00", "step": "pipeline", "status": "started", "chapter_id": "01"}
+{"timestamp_utc": "2026-03-06T22:02:45.282246+00:00", "step": "load_chapter_seed", "status": "completed", "chapter_id": "01", "details": {"chars": 555}}
+{"timestamp_utc": "2026-03-06T22:02:45.283768+00:00", "step": "load_all_chapters", "status": "completed", "chapter_id": "01", "details": {"chapter_count": 1}}
+{"timestamp_utc": "2026-03-06T22:02:47.745509+00:00", "step": "vector_embed_first_load", "status": "completed", "chapter_id": "01"}
+{"timestamp_utc": "2026-03-06T22:02:48.892854+00:00", "step": "vector_retrieve_context", "status": "completed", "chapter_id": "01", "details": {"hits": 1}}
+{"timestamp_utc": "2026-03-06T22:03:51.862452+00:00", "step": "draft_agent", "status": "completed", "chapter_id": "01", "details": {"chars": 11762}}
+{"timestamp_utc": "2026-03-06T22:04:05.276666+00:00", "step": "verify_agent", "status": "completed", "chapter_id": "01", "details": {"chars": 2536}}
+{"timestamp_utc": "2026-03-06T22:04:21.074609+00:00", "step": "refine_agent", "status": "completed", "chapter_id": "01", "details": {"chars": 12535}}
+{"timestamp_utc": "2026-03-06T22:04:21.076767+00:00", "step": "write_chapter", "status": "completed", "chapter_id": "01", "details": {"path": "C:\\Users\\james\\PycharmProjects\\book_architect\\book\\chapters\\01.md", "chars": 12062}}
+{"timestamp_utc": "2026-03-06T22:04:21.884812+00:00", "step": "vector_update_chapter", "status": "completed", "chapter_id": "01"}
+{"timestamp_utc": "2026-03-06T22:04:21.895845+00:00", "step": "consistency_agent", "status": "completed", "chapter_id": "01", "details": {"chars": 646}}
+{"timestamp_utc": "2026-03-06T22:04:21.899047+00:00", "step": "legal_accuracy_agent", "status": "completed", "chapter_id": "01", "details": {"chars": 280}}
+{"timestamp_utc": "2026-03-06T22:04:21.899984+00:00", "step": "pipeline", "status": "completed", "chapter_id": "01"}
+{"timestamp_utc": "2026-03-06T22:04:21.902343+00:00", "step": "run_command", "status": "completed", "chapter_id": "01"}
+{"timestamp_utc": "2026-03-06T22:04:21.903113+00:00", "step": "cli_command", "status": "failed", "details": {"error": "'charmap' codec can't encode character '\\u274c' in position 151: character maps to <undefined>", "command": "run"}}
+{"timestamp_utc": "2026-03-06T22:04:40.439336+00:00", "step": "export_command", "status": "started", "chapter_id": "01", "details": {"format": "markdown"}}
+{"timestamp_utc": "2026-03-06T22:04:40.440672+00:00", "step": "export_command", "status": "completed", "chapter_id": "01", "details": {"format": "markdown", "path": "C:\\Users\\james\\PycharmProjects\\book_architect\\exports\\markdown\\chapter_01.md"}}
+{"timestamp_utc": "2026-03-06T22:04:40.497192+00:00", "step": "audit_command", "status": "started"}
+{"timestamp_utc": "2026-03-06T22:04:40.694021+00:00", "step": "audit_command", "status": "completed"}
+{"timestamp_utc": "2026-03-06T22:04:41.483262+00:00", "step": "run_command", "status": "started", "chapter_id": "01"}
+{"timestamp_utc": "2026-03-06T22:04:45.553854+00:00", "step": "pipeline", "status": "started", "chapter_id": "01"}
+{"timestamp_utc": "2026-03-06T22:04:45.555155+00:00", "step": "load_chapter_seed", "status": "completed", "chapter_id": "01", "details": {"chars": 12063}}
+{"timestamp_utc": "2026-03-06T22:04:45.557419+00:00", "step": "load_all_chapters", "status": "completed", "chapter_id": "01", "details": {"chapter_count": 1}}
+{"timestamp_utc": "2026-03-06T22:04:45.610301+00:00", "step": "vector_embed_first_load", "status": "completed", "chapter_id": "01"}
+{"timestamp_utc": "2026-03-06T22:04:47.142009+00:00", "step": "vector_retrieve_context", "status": "completed", "chapter_id": "01", "details": {"hits": 1}}
+{"timestamp_utc": "2026-03-06T22:06:02.714941+00:00", "step": "draft_agent", "status": "completed", "chapter_id": "01", "details": {"chars": 15203}}
+{"timestamp_utc": "2026-03-06T22:06:15.300953+00:00", "step": "verify_agent", "status": "completed", "chapter_id": "01", "details": {"chars": 1537}}
+{"timestamp_utc": "2026-03-06T22:06:31.801496+00:00", "step": "refine_agent", "status": "completed", "chapter_id": "01", "details": {"chars": 13501}}
+{"timestamp_utc": "2026-03-06T22:06:31.811722+00:00", "step": "write_chapter", "status": "completed", "chapter_id": "01", "details": {"path": "C:\\Users\\james\\PycharmProjects\\book_architect\\book\\chapters\\01.md", "chars": 13235}}
+{"timestamp_utc": "2026-03-06T22:06:32.978598+00:00", "step": "vector_update_chapter", "status": "completed", "chapter_id": "01"}
+{"timestamp_utc": "2026-03-06T22:06:32.984403+00:00", "step": "consistency_agent", "status": "completed", "chapter_id": "01", "details": {"chars": 81}}
+{"timestamp_utc": "2026-03-06T22:06:32.986243+00:00", "step": "legal_accuracy_agent", "status": "completed", "chapter_id": "01", "details": {"chars": 170}}
+{"timestamp_utc": "2026-03-06T22:06:32.986672+00:00", "step": "pipeline", "status": "completed", "chapter_id": "01"}
+{"timestamp_utc": "2026-03-06T22:06:32.989658+00:00", "step": "run_command", "status": "completed", "chapter_id": "01"}
+{"timestamp_utc": "2026-03-06T22:06:38.722048+00:00", "step": "export_command", "status": "started", "chapter_id": "01", "details": {"format": "pdf"}}
+{"timestamp_utc": "2026-03-06T22:06:44.262990+00:00", "step": "export_command", "status": "completed", "chapter_id": "01", "details": {"format": "pdf", "path": "C:\\Users\\james\\PycharmProjects\\book_architect\\exports\\pdf\\chapter_01.pdf"}}

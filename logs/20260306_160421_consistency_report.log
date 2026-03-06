@@ -1,0 +1,13 @@
+# Consistency Report
+
+Status: ISSUES FOUND
+
+## Findings
+- [FLAG] Chapter 01: Preferred terminology violation: replace pattern '\bsteno\s+notes\b' with 'audio'.
+- [FAIL] Chapter 01: Banned phrase found: 'In this section'.
+- [FAIL] Chapter 01: Banned phrase found: 'It is important to note'.
+- [FAIL] Chapter 01: Banned phrase found: 'Court reporting plays a crucial role'.
+- [FAIL] Chapter 01: Banned phrase found: 'Throughout history'.
+- [FAIL] Chapter 01: Banned phrase found: 'leveraging cutting-edge technology'.
+- [FAIL] Chapter 01: Banned phrase found: 'in today's fast-paced world'.
+- [FAIL] Chapter 01: Banned phrase found: 'game-changer'.
